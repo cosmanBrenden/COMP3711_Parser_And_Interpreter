@@ -25,7 +25,7 @@ Then enter the following lines to load the program:
 ```
 
 The functions that to use are: 
-- ```(evaluate-string str)``` to evaluate a line with the interpreter,
+- ```(eval-string str)``` to evaluate a line with the interpreter,
 - ```(parse-string str)``` to generate tokens (though the evaluate-string already does this), 
 - ```(test-interpreter)``` to test the interpreter,
 - and ```(test-parser)``` to test the parser.
